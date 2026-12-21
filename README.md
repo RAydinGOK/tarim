@@ -1,0 +1,2 @@
+# tarim
+meyve stok
